@@ -1,8 +1,7 @@
 This is a demo project on git and github.
-Creating a local repo.
-Then uploading the local repo to remote repo.
+1st- Creating a local repo.
+    Then uploading the local repo to remote repo.
 
-Adding a new line to the file and then again commit.
-Doing third commit
+2nd- Adding a new line to the file and then again commit.
 
-Test line
+3rd- Doing third commit
