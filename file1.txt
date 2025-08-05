@@ -1,7 +1,9 @@
 1st - This is a demo project on git and github.
-        Creating a local repo.
+       Creating a local repo.
         Then uploading the local repo to remote repo.
 
-2nd- Adding a new line to the file and then again commit.
+2nd -  Adding a new line to the file and then again commit.
+        
+3rd - Doing third commit
 
-3rd- Doing third commit
+4th - created the main branch
