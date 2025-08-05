@@ -1,6 +1,6 @@
-This is a demo project on git and github.
-1st- Creating a local repo.
-    Then uploading the local repo to remote repo.
+1st - This is a demo project on git and github.
+        Creating a local repo.
+        Then uploading the local repo to remote repo.
 
 2nd- Adding a new line to the file and then again commit.
 
